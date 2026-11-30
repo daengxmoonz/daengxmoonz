@@ -13,6 +13,8 @@
 
 <div align="center">
 
+<a href="https://tenor.com/view/dancing-cat-dance-cat-kicau-mania-gif-5602905734228390953"><img src="https://media1.tenor.com/m/TcGFFG6utCkAAAAC/dancing-cat-dance.gif" height="140" alt="Dancing cat" /></a>
+<br />
 <img src="https://komarev.com/ghpvc/?username=daengxmoonz&label=Profile%20views&color=16a34a&style=flat-square" alt="Profile views" />
 
 </div>
