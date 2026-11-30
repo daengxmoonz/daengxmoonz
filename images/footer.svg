@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', ui-monospace, Menlo, Consolas, monospace">
   <style>
-    .track { animation: scroll 22s linear infinite; }
+    .track { animation: scroll 24s linear infinite; }
     @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-900px); } }
   </style>
   <defs>
     <linearGradient id="fade" x1="0" x2="1">
-      <stop offset="0" stop-color="#0b1220"/><stop offset=".08" stop-color="#0b1220" stop-opacity="0"/>
-      <stop offset=".92" stop-color="#0b1220" stop-opacity="0"/><stop offset="1" stop-color="#0b1220"/>
+      <stop offset="0" stop-color="#0a0a0a"/><stop offset=".07" stop-color="#0a0a0a" stop-opacity="0"/>
+      <stop offset=".93" stop-color="#0a0a0a" stop-opacity="0"/><stop offset="1" stop-color="#0a0a0a"/>
     </linearGradient>
-    <clipPath id="c"><rect width="900" height="70" rx="12"/></clipPath>
+    <clipPath id="c"><rect width="900" height="56" rx="10"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="900" height="70" fill="#0b1220"/>
-    <g class="track" font-size="15" fill="#94a3b8">
-      <text x="0" y="41">Thanks for stopping by ✦ Secure, build &amp; connect ✦ hahah.id ✦ Network · Security · Homelab ✦&#160;</text>
-      <text x="900" y="41">Thanks for stopping by ✦ Secure, build &amp; connect ✦ hahah.id ✦ Network · Security · Homelab ✦&#160;</text>
+    <rect width="900" height="56" fill="#0a0a0a"/>
+    <g class="track" font-size="15" fill="#00ff66">
+      <text x="0" y="34" textLength="900" lengthAdjust="spacing">thanks for stopping by ✦ secure, build &amp; connect ✦ hahah.id ✦ network · security · homelab ✦</text>
+      <text x="900" y="34" textLength="900" lengthAdjust="spacing">thanks for stopping by ✦ secure, build &amp; connect ✦ hahah.id ✦ network · security · homelab ✦</text>
     </g>
-    <rect width="900" height="70" fill="url(#fade)"/>
+    <rect width="900" height="56" fill="url(#fade)"/>
   </g>
 </svg>
