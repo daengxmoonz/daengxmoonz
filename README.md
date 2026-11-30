@@ -6,24 +6,10 @@
 
 </div>
 
-<table width="100%" align="center">
-<tr>
-<td align="center" width="50%">
-<a href="https://hahah.id">
-<strong>Visit my website</strong>
-<br /><br />
-<img src="images/globe.svg" height="100" alt="Globe" />
-</a>
-</td>
-<td align="center" width="50%">
-<a href="https://hahah.id/blog/">
-<strong>Read my blog</strong>
-<br /><br />
-<img src="images/blog.svg" height="100" alt="Notebook" />
-</a>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://hahah.id"><img src="images/website.svg" width="49%" alt="Visit my website: hahah.id" /></a>
+<a href="https://hahah.id/blog/"><img src="images/blog-card.svg" width="49%" alt="Read my blog" /></a>
+</p>
 
 <div align="center">
 

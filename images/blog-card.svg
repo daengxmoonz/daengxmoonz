@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 170" width="440" height="170" font-family="'DejaVu Sans Mono', 'Ubuntu Mono', ui-monospace, Menlo, Consolas, monospace">
+  <style>
+    .type { clip-path: inset(0 100% 0 0); animation: type 1.2s steps(20, end) .4s forwards, loop 6s 2s infinite; }
+    .out { opacity: 0; animation: show .01s 1.8s forwards; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .icon { animation: bob 2.4s ease-in-out infinite; transform-origin: 380px 98px; }
+    .arrow { animation: nudge 1.4s ease-in-out infinite; }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes nudge { 50% { transform: translateX(5px); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes bob { 50% { transform: translateY(-5px) rotate(-6deg); } }
+  </style>
+  <defs>
+    <pattern id="ln" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00ff66" opacity=".04"/></pattern>
+    <filter id="g" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="1.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="438" height="168" rx="10" fill="#0a0a0a" stroke="#14532d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="438" height="168" rx="10" fill="url(#ln)"/>
+  <rect x="1" y="1" width="438" height="28" rx="10" fill="#1f1f1f"/><rect x="1" y="19" width="438" height="10" fill="#1f1f1f"/>
+  <circle cx="18" cy="15" r="5" fill="#ff5f57"/><circle cx="34" cy="15" r="5" fill="#febc2e"/><circle cx="50" cy="15" r="5" fill="#28c840"/>
+  <text x="220" y="19" fill="#8a8a8a" font-size="11" text-anchor="middle">blog</text>
+  <g filter="url(#g)">
+    <text x="20" y="66" font-size="15"><tspan fill="#4ade80" font-weight="700">~</tspan><tspan fill="#e5e5e5">$ </tspan></text>
+    <text x="44" y="66" font-size="15" fill="#e5e5e5" class="type">cat ~/blog/*.md</text>
+    <g class="out">
+      <text x="20" y="104" font-size="24" font-weight="700" fill="#00ff66">Read my blog</text>
+      <text x="20" y="132" font-size="13" fill="#86efac">homelab · networking · notes</text>
+      <g class="arrow"><text x="20" y="156" font-size="13" fill="#4ade80">open <tspan font-weight="700">→</tspan></text></g>
+    </g>
+    <g class="icon" fill="none" stroke="#00ff66" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="352" y="66" width="50" height="66" rx="6"/><path d="M362 84 H392 M362 98 H392 M362 112 H382"/><path d="M402 70 L414 82 L392 104 L382 106 L384 96 Z" fill="#0a0a0a"/></g>
+  </g>
+</svg>
