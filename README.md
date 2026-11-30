@@ -2,7 +2,7 @@
 
 <img src="https://readmes.pages.dev/text/say/Hi%2C%20I'm%20Habib%20%F0%9F%91%8B/typing/size-44/color-38bdf8" alt="Hi, I'm Habib 👋" />
 
-<img src="images/hero.svg" width="100%" alt="whoami: Habib Al Fitrah, Network Engineer · SOC Infrastructure · Network Security" />
+<img src="images/terminal.svg" width="100%" alt="whoami: Habib Al Fitrah, Network Engineer · SOC Infrastructure · Network Security" />
 
 </div>
 
@@ -18,5 +18,5 @@
 </div>
 
 <div align="center">
-<img src="images/footer.svg" width="100%" alt="Thanks for stopping by" />
+<img src="images/marquee.svg" width="100%" alt="Thanks for stopping by" />
 </div>
