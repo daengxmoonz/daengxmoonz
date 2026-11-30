@@ -26,5 +26,11 @@
 </table>
 
 <div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=daengxmoonz&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile views" />
+
+</div>
+
+<div align="center">
 <img src="images/footer.svg" width="100%" alt="Thanks for stopping by" />
 </div>
